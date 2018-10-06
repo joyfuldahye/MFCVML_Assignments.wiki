@@ -4,9 +4,11 @@
 ### How to combine multiple github repositories into a single repository without losing commit histories in Mac env. 
 
 
+-------------------------------------------------------------------------------
+
+
 * This tutorial deals with Mac environment only.  
 * For window users, 'https://saintgimp.org/2013/01/22/merging-two-git-repositories-into-one-repository-without-losing-file-history/' will be helpful.
-
 
 
 #### 1. Create a new empty repository 'your new repo'. 
