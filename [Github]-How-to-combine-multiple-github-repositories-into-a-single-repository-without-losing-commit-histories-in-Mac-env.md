@@ -11,7 +11,7 @@
 * For window users, 'https://saintgimp.org/2013/01/22/merging-two-git-repositories-into-one-repository-without-losing-file-history/' will be helpful.
 
 
-#### 1. Create a new empty repository 'your new repo'. 
+#### 1. Create a new empty repository 'your new repo' where you combine multiple repositories. 
 $ git init  
 $ git remote add origin 'your new repo URL'  
 $ git clone 'your new repo URL'   
