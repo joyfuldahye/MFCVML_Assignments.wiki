@@ -1,0 +1,1 @@
+* Removing a remote: https://help.github.com/articles/removing-a-remote/
