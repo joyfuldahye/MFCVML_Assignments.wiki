@@ -33,7 +33,7 @@ yournewlocal$ git commit -m "move old_a contents into subdir"
 #### 6. Push all change  
 yournewlocal$ git push origin master
 
-Now you complete copying one of your old repositories into your new repository with all commit history.
+* Now you complete copying one of your old repositories into your new repository with all commit history.
 
 #### 7. Repeat step 2 - step 6 to combine other repositories 
 
