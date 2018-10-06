@@ -13,7 +13,7 @@
 
 #### 1. Create a new empty repository 'your new repo'. 
 $ git init  
-$ git remote add origin <your new repo URL>  
+$ git remote add origin $<your new repo URL>$ 
 $ git clone <your new repo URL>   
 
 
