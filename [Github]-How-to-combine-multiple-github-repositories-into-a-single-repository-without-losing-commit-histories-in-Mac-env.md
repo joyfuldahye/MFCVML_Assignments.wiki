@@ -23,6 +23,9 @@ $ git remote add -f old_a 'your old repo a URL'
 
 #### 3. Merge files from old_a/master into origin/master of 'your new repo'  
 $ git merge old_a/master --allow-unrelated-histories   
+* You may be required to write the merge message in this step   
+* To start to write, hit i
+* To terminate editor mode, hit esc and then hit :wq 
 
 
 #### 4. Move the contents of old_a repo into a subdirectory to prevent conflicts with the other repo merging later on  
@@ -40,6 +43,5 @@ $ git push origin master
 * Now you complete copying one of your old repositories into your new repository with all commit history.
 
 #### 7. Repeat step 2 - step 6 to combine other repositories 
-
 
 
