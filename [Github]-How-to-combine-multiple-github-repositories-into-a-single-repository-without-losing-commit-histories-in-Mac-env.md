@@ -13,12 +13,12 @@
 
 #### 1. Create a new empty repository 'your new repo'. 
 $ git init  
-$ git remote add origin $<your new repo URL>$ 
-$ git clone <your new repo URL>   
+$ git remote add origin 'your new repo URL' 
+$ git clone 'your new repo URL'   
 
 
 #### 2. Add a remote for and fetch 'your old repo a'  
-$ git remote add -f old_a <your old repo a URL>  
+$ git remote add -f old_a 'your old repo a URL'  
 
 
 #### 3. Merge files from old_a/master into origin/master of 'your new repo'  
@@ -26,12 +26,12 @@ $ git merge old_a/master --allow-unrelated-histories
 
 
 #### 4. Move the contents of old_a repo into a subdirectory to prevent conflicts with the other repo merging later on  
-$ mkdir <new directory name for old_a>  
-$ git mv <drag all contents which are created in your> ./<new directory name for old_a>  
+$ mkdir 'new directory name for old_a'  
+$ git mv _'drag all contents of old repo from your current local repo'_  ./'new directory name for old_a'  
 
 
 #### 5. Commit the move  
-$ git commit -m "move old_a contents into subdir"  
+$ git commit -m 'move old_a contents into subdir"  
 
 
 #### 6. Push all change  
